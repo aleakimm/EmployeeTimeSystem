@@ -1,0 +1,14 @@
+C:\Users\Administrator\Desktop\EmployeeTimeSystem\bin\Debug\net11.0\EmployeeTimeSystem.exe
+C:\Users\Administrator\Desktop\EmployeeTimeSystem\bin\Debug\net11.0\EmployeeTimeSystem.deps.json
+C:\Users\Administrator\Desktop\EmployeeTimeSystem\bin\Debug\net11.0\EmployeeTimeSystem.runtimeconfig.json
+C:\Users\Administrator\Desktop\EmployeeTimeSystem\bin\Debug\net11.0\EmployeeTimeSystem.dll
+C:\Users\Administrator\Desktop\EmployeeTimeSystem\bin\Debug\net11.0\EmployeeTimeSystem.pdb
+C:\Users\Administrator\Desktop\EmployeeTimeSystem\obj\Debug\net11.0\EmployeeTimeSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\EmployeeTimeSystem\obj\Debug\net11.0\EmployeeTimeSystem.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\EmployeeTimeSystem\obj\Debug\net11.0\EmployeeTimeSystem.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\EmployeeTimeSystem\obj\Debug\net11.0\EmployeeTimeSystem.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\EmployeeTimeSystem\obj\Debug\net11.0\EmployeeTimeSystem.dll
+C:\Users\Administrator\Desktop\EmployeeTimeSystem\obj\Debug\net11.0\refint\EmployeeTimeSystem.dll
+C:\Users\Administrator\Desktop\EmployeeTimeSystem\obj\Debug\net11.0\EmployeeTimeSystem.pdb
+C:\Users\Administrator\Desktop\EmployeeTimeSystem\obj\Debug\net11.0\EmployeeTimeSystem.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\EmployeeTimeSystem\obj\Debug\net11.0\ref\EmployeeTimeSystem.dll
